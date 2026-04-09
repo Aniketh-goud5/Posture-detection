@@ -1,0 +1,28 @@
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local Database (Store local data, don't commit)
+*.db
+posture.db
+
+# Environment Variables / Secrets
+.env
+
+# IDE / Editor folders
+.vscode/
+.idea/
+
+# Operating System files
+.DS_Store
+Thumbs.db
+
+# Generated Artifacts
+*.pdf
+plots/
